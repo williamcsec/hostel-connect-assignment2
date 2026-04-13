@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | NITK Hostel Connect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-bg">
+
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo-area">
+                <img src="assets/logo.png" alt="NIT KKR Logo" class="logo-img">
+                <span class="brand-name">NITK Hostel Connect</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="leave.html">Apply Leave</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="glass-card">
+        <h2>Welcome Back</h2>
+        <p>Login to your hostel portal account</p>
+        
+        <form onsubmit="return handleLogin(event)">
+            <div class="form-group">
+                <label for="id">Student / Staff ID</label>
+                <input type="text" id="id" placeholder="Enter your ID" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; margin-bottom: 20px; font-size: 0.85rem;">
+                <label style="display: flex; align-items: center; gap: 5px; cursor: pointer;">
+                    <input type="checkbox"> Remember me
+                </label>
+                <a href="#" style="color: var(--primary); text-decoration: none;">Forgot Password?</a>
+            </div>
+            
+            <button type="submit" class="btn-primary btn-full">Sign In</button>
+        </form>
+        
+        <div style="text-align: center; margin-top: 30px; font-size: 0.9rem;">
+            <p>New Student? <a href="#" style="color: var(--primary); font-weight: 600; text-decoration: none;">Apply for Hostel</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
